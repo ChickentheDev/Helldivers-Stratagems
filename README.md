@@ -1,5 +1,7 @@
 # Helldivers Stratagems
 
+> **Status: Active** — in active development, with regular updates.
+
 Call down Helldivers-style stratagems in Minecraft. Enter an arrow-key code on the
 **Stratagem Uplink**, throw the beacon, and watch the skies fall.
 
